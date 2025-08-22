@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Himanshu Gupta Task</string>
+    <string name="rs_amount">₹ %.2f</string>
+    <string name="portfolio">Portfolio</string>
+    <string name="ltp_rs_amount">LTP: ₹ %.2f</string>
+    <string name="pnl_rs_amount">P&amp;L: ₹ %.2f</string>
+    <string name="net_qty_s">NET QTY: %d</string>
+</resources>

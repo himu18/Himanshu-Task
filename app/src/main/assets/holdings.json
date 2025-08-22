@@ -1,0 +1,11 @@
+{
+  "data": {
+    "userHolding": [
+      {"symbol": "ABC", "avgPrice": 100.0, "quantity": 10, "ltp": 110.0, "close": 108.0},
+      {"symbol": "XYZ", "avgPrice": 200.0, "quantity": 5, "ltp": 190.0, "close": 195.0}
+    ]
+  }
+}
+
+
+
